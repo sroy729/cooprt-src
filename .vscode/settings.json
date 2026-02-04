@@ -1,0 +1,8 @@
+{
+    "files.associations": {
+        "array": "cpp",
+        "iosfwd": "cpp",
+        "fstream": "cpp",
+        "bitset": "cpp"
+    }
+}
